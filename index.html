@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Interactive Panorama</title>
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/pannellum/build/pannellum.css"/>
+
+<script src="https://cdn.jsdelivr.net/npm/pannellum/build/pannellum.js"></script>
+
+<style>
+html, body {
+    margin:0;
+    height:100%;
+}
+
+#panorama {
+    width:100%;
+    height:100%;
+}
+</style>
+
+</head>
+
+<body>
+
+<div id="panorama"></div>
+
+<script>
+
+pannellum.viewer('panorama', {
+
+    "type":"equirectangular",
+
+    "panorama":"set3_360_smaller.jpg",
+
+    "haov":160,
+
+    "vaov":40,
+
+    "autoLoad":true,
+
+    "hfov":100,
+
+    "minHfov":30,
+
+    "maxHfov":120
+
+});
+
+</script>
+
+</body>
+</html>
